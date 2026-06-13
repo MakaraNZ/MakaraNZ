@@ -2,7 +2,7 @@
 
 **Ngāpuhi, Mahurehure hapū. Waikato, Aotearoa New Zealand.**
 
-Founder of [Be Uncommon](https://www.beuncommon.nz) — a Human Enhanced Performance (HEP) coaching practice grounded in Mātauranga Māori, whole-person development, and 20+ years of senior leadership across business, sport, and the military.
+Founder of [Be Uncommon](https://www.beuncommon.nz) — a Human Enhanced Performance (HEP) coaching practice grounded in Mātauranga Māori, whole-person development, and 20+ years of senior leadership across education, business, community, sport, and high-performance environments.
 
 ---
 
